@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "timestamp": "2024-01-01T12:00:00Z",
+    "startTime": 1704110400000,
+    "endTime": 1704110460000,
+    "duration": 60000,
+    "actionCount": 5,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "version": "1.0.0"
+  },
+  "actions": [
+    {
+      "type": "navigate",
+      "url": "https://chatgpt.com",
+      "timestamp": 1704110400000,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "type": "click",
+      "selector": "button[data-testid='login-button']",
+      "coordinates": {
+        "x": 960,
+        "y": 540
+      },
+      "timestamp": 1704110405000,
+      "url": "https://chatgpt.com",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "element": {
+        "tagName": "BUTTON",
+        "textContent": "Log in"
+      }
+    },
+    {
+      "type": "input",
+      "selector": "input[type='email']",
+      "value": "user@example.com",
+      "timestamp": 1704110410000,
+      "url": "https://chatgpt.com",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "element": {
+        "tagName": "INPUT",
+        "type": "email",
+        "placeholder": "Email address"
+      }
+    },
+    {
+      "type": "click",
+      "selector": "button[type='submit']",
+      "coordinates": {
+        "x": 960,
+        "y": 600
+      },
+      "timestamp": 1704110415000,
+      "url": "https://chatgpt.com",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "element": {
+        "tagName": "BUTTON",
+        "textContent": "Continue"
+      }
+    },
+    {
+      "type": "input",
+      "selector": "textarea[data-testid='chat-input']",
+      "value": "Hello! Can you help me with a coding question?",
+      "timestamp": 1704110420000,
+      "url": "https://chatgpt.com",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "element": {
+        "tagName": "TEXTAREA",
+        "placeholder": "Message ChatGPT..."
+      }
+    }
+  ]
+}

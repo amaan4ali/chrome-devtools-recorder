@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 300px;
+      padding: 20px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      margin: 0;
+    }
+    
+    .container {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      padding: 20px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    }
+    
+    h1 {
+      text-align: center;
+      margin: 0 0 20px 0;
+      font-size: 18px;
+      font-weight: 600;
+    }
+    
+    .status {
+      text-align: center;
+      margin: 15px 0;
+      padding: 10px;
+      border-radius: 8px;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+    
+    .status.recording {
+      background: rgba(255, 59, 48, 0.2);
+      border: 2px solid #ff3b30;
+      animation: pulse 2s infinite;
+    }
+    
+    .status.stopped {
+      background: rgba(52, 199, 89, 0.2);
+      border: 2px solid #34c759;
+    }
+    
+    @keyframes pulse {
+      0% { opacity: 1; }
+      50% { opacity: 0.7; }
+      100% { opacity: 1; }
+    }
+    
+    .controls {
+      display: flex;
+      gap: 10px;
+      margin: 20px 0;
+    }
+    
+    button {
+      flex: 1;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-size: 14px;
+    }
+    
+    .record-btn {
+      background: linear-gradient(45deg, #ff3b30, #ff6b6b);
+      color: white;
+    }
+    
+    .record-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(255, 59, 48, 0.4);
+    }
+    
+    .stop-btn {
+      background: linear-gradient(45deg, #34c759, #4cd964);
+      color: white;
+    }
+    
+    .stop-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(52, 199, 89, 0.4);
+    }
+    
+    .download-btn {
+      background: linear-gradient(45deg, #007aff, #5ac8fa);
+      color: white;
+      width: 100%;
+      margin-top: 10px;
+    }
+    
+    .download-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0, 122, 255, 0.4);
+    }
+    
+    .download-btn:disabled {
+      background: #666;
+      cursor: not-allowed;
+      transform: none;
+      box-shadow: none;
+    }
+    
+    .stats {
+      margin-top: 15px;
+      font-size: 12px;
+      opacity: 0.8;
+    }
+    
+    .action-count {
+      font-weight: 600;
+      color: #ffd700;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎬 Action Recorder</h1>
+    
+    <div id="status" class="status stopped">
+      Ready to record
+    </div>
+    
+    <div class="controls">
+      <button id="recordBtn" class="record-btn">🔴 Record</button>
+      <button id="stopBtn" class="stop-btn" disabled>⏹️ Stop</button>
+    </div>
+    
+    <button id="downloadBtn" class="download-btn" disabled>
+      📥 Download Action Trace
+    </button>
+    
+    <div class="stats">
+      Actions recorded: <span id="actionCount" class="action-count">0</span>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
+
